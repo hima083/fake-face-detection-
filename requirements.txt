@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+tensorflow>=2.10
+opencv-python
+pillow
+numpy
+python-multipart
+pytest
+pytest-asyncio
+httpx
+black
+flake8
