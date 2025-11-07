@@ -1,5 +1,5 @@
 
-# Fake Face Detection System — Advanced (Recruiter-ready)
+# Fake Face Detection System — Advanced
 
 This repository contains an advanced, production-oriented fake-face detection system using **transfer learning** (MobileNetV2), served via **FastAPI**, with model caching, Dockerfile, and CI workflow for tests and linting.
 
