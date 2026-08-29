@@ -12,7 +12,7 @@ This repository contains an advanced, production-oriented fake-face detection sy
 - Dockerfile for containerizing the app
 - GitHub Actions CI workflow (lint + tests)
 
-> Note: The repo does not include large datasets or pretrained model binaries. Use your own datasets placed under `data/real/` and `data/fake/` and run `python src/train_model.py` to produce `model/fake_face_model.h5`.
+
 
 ## Quick start (local)
 ```bash
